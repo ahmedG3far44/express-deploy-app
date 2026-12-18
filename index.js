@@ -9,7 +9,7 @@ app.use(express.json());
 const PLACEHOLDER_URL = "https://jsonplaceholder.org";
 
 app.get("/", (req, res) => {
-  res.send("<h1>Deploy Express App with Webhooks</h1>");
+  res.send("<h1>Deploy Express App with Webhooks By Ahmed G3far</h1>");
 });
 
 app.get("/comments", async (req, res) => {
@@ -21,7 +21,7 @@ app.get("/comments", async (req, res) => {
     const { page, results_per_page } = query;
 
     if (!response.ok) {
-      throw new Error("Failed to fetch photos data");
+      throw new Error("Failed to fetch comments data");
     }
 
     const comments = await response.json();
