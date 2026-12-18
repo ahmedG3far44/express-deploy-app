@@ -9,7 +9,7 @@ app.use(express.json());
 const PLACEHOLDER_URL = "https://jsonplaceholder.org";
 
 app.get("/", (req, res) => {
-  res.send("<h1>Express App is running</h1>");
+  res.send("<h1>Deploy Express App with Webhooks</h1>");
 });
 
 app.get("/comments", async (req, res) => {
